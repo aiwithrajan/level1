@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.js",
+  "sourceRoot": "../../../",
+  "sources": ["lunara.compact", "compiler/standard-library.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;EAAA;;;;;;;;;;MA2BA,AAAA,YAOC;;;;;cANC,OAAuB;cACvB,YAAqB;;;;;;;;;;;;;;;;;;yCADrB,OAAuB,+BACvB,YAAqB;;;;;;;;;8CADrB,OAAuB;8CACvB,YAAqB;;;OAKtB;MAED,AAAA,aAEC;;;;;;;;;;;;;;;;;;;;;;OAAA;;;;;;;;;;GACA;EAvCD;;;;;;;;;;;;;;;;;;;;;;;;;;;;;IAcA;;;;;;;;;yEAA4C;IAE5C;;;;;;;;;yEAAwC;IAExC;;;;;;;;;yEAAiC;;;;;;;GAqBhC;ECvCD,AAAA,kBAAA;oEAAA;;;EDoBA,AAAA,aAKC,CALkB,YAAqB;;mCAGpC,YAAU;GAEb;EAED,AAAA,eAOC,4BANC,OAAuB,EACvB,YAAqB;IAErB;;;;;;;2HAAuB,OAAK;;yEAAjB;UACX,KAAc,sBAAuB,YAAU;IAA/C;;;;;;;2HAAA,KAAc;;yEAAA;UACd,KAAS;IAAT;;;;;;;;;;6FAAA,KAAS;;;;wEAAA;;GACV;EAED,AAAA,gBAEC;mCADQ;;;;;;;;;;;wGAAS;GACjB;;;;;;;;;;;;;;;;IAxBD;qCAAA;;;;;;;;;;;0GAA4C;KAAA;IAE5C;qCAAA;;;;;;;;;;;0GAAwC;KAAA;IAExC;qCAAA;;;;;;;;;;;0GAAiC;KAAA;;;;;;;;;;"
+}

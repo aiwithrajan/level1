@@ -1,0 +1,39 @@
+pragma language_version >= 0.23;
+
+import CompactStandardLibrary;
+
+// Lunara — Level 1 Compact contract for Rise In × Midnight
+// New Moon to Full: Monthly Moonshots on Midnight
+//
+// Privacy model for this first contract:
+// - Circuit arguments are private by default.
+// - `publicTitle` is the only idea text we choose to disclose on-chain.
+// - `ideaCommitment` is a persistent hash of a private 32-byte secret.
+//   The actual moonshot description never leaves the prover as plaintext.
+// - `sealCount` is a public Counter of how many times a pledge was sealed.
+
+export ledger publicTitle: Opaque<"string">;
+
+export ledger ideaCommitment: Bytes<32>;
+
+export ledger sealCount: Counter;
+
+circuit commitIdea(ideaSecret: Bytes<32>): Bytes<32> {
+  return persistentHash<Vector<2, Bytes<32>>>([
+    pad(32, "lunara:idea:v1"),
+    ideaSecret,
+  ]);
+}
+
+export circuit sealMoonshot(
+  title: Opaque<"string">,
+  ideaSecret: Bytes<32>,
+): [] {
+  publicTitle = disclose(title);
+  ideaCommitment = disclose(commitIdea(ideaSecret));
+  sealCount.increment(1);
+}
+
+export circuit readSealCount(): Uint<64> {
+  return sealCount;
+}
